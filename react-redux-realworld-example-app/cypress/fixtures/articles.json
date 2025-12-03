@@ -1,0 +1,32 @@
+{
+  "article1": {
+    "title": "Test Article About Testing",
+    "description": "This is a comprehensive test article description",
+    "body": "This is the main body of the test article. It contains detailed information about testing strategies and methodologies.",
+    "tagList": ["testing", "automation", "cypress"]
+  },
+  "article2": {
+    "title": "Introduction to Web Development",
+    "description": "A beginner's guide to modern web development",
+    "body": "Web development has evolved significantly over the years. This article covers the basics of HTML, CSS, and JavaScript.",
+    "tagList": ["webdev", "javascript", "html"]
+  },
+  "article3": {
+    "title": "React Best Practices",
+    "description": "Learn the best practices for React development",
+    "body": "React is a popular JavaScript library for building user interfaces. Here are some best practices to follow when developing React applications.",
+    "tagList": ["react", "javascript", "frontend"]
+  },
+  "editedArticle": {
+    "title": "Updated Test Article",
+    "description": "This article has been updated",
+    "body": "This is the updated content of the article with new information.",
+    "tagList": ["updated", "edited", "testing"]
+  },
+  "longArticle": {
+    "title": "Complete Guide to Performance Testing with k6",
+    "description": "An in-depth guide covering all aspects of performance testing",
+    "body": "Performance testing is crucial for ensuring your application can handle the expected load. This comprehensive guide covers load testing, stress testing, spike testing, and soak testing using k6.\n\n## Load Testing\n\nLoad testing involves gradually increasing the number of virtual users to test system behavior under expected load.\n\n## Stress Testing\n\nStress testing pushes the system beyond its normal capacity to find the breaking point.\n\n## Spike Testing\n\nSpike testing involves sudden increases in load to test system resilience.\n\n## Soak Testing\n\nSoak testing runs for extended periods to detect memory leaks and degradation over time.",
+    "tagList": ["performance", "k6", "testing", "loadtesting"]
+  }
+}
